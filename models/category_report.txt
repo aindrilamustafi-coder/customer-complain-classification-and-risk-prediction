@@ -1,0 +1,15 @@
+Best model: Logistic Regression
+
+                       precision    recall  f1-score   support
+
+         Bank account       0.73      0.80      0.77       569
+Credit / prepaid card       0.65      0.80      0.72       729
+     Credit reporting       0.97      0.85      0.90      6090
+      Debt collection       0.70      0.82      0.76      1404
+                Loans       0.52      0.81      0.63       401
+       Money transfer       0.69      0.76      0.72       292
+             Mortgage       0.82      0.91      0.86       493
+
+             accuracy                           0.84      9978
+            macro avg       0.73      0.82      0.77      9978
+         weighted avg       0.86      0.84      0.84      9978
